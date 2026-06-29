@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog SYSTEM "nutrition.dtd">
+<catalog>
+  <item>
+    <name>Banana</name>
+    <category>Add-On</category>
+    <description>Freshly sliced Cavendish bananas.</description>
+    <calories>105</calories>
+    <benefits>High in potassium for muscle recovery.</benefits>
+  </item>
+  <item>
+    <name>Almonds</name>
+    <category>Crunch</category>
+    <description>Roasted, unsalted almond slivers.</description>
+    <calories>82</calories>
+    <benefits>Rich in healthy fats and Vitamin E.</benefits>
+  </item>
+  <item>
+    <name>Chia Seeds</name>
+    <category>Base</category>
+    <description>Organic black chia seeds soaked in milk.</description>
+    <calories>138</calories>
+    <benefits>Massive source of Omega-3s and dietary fiber.</benefits>
+  </item>
+  <item>
+    <name>Peanut Butter Bliss</name>
+    <category>Signature Bowl</category>
+    <description>Creamy peanut butter, roasted peanuts, and a drizzle of honey over classic overnight oats.</description>
+    <calories>380</calories>
+    <benefits>Packed with protein and healthy fats for lasting energy.</benefits>
+    <price>130</price>
+    <image>images/18.jpg</image>
+  </item>
+  <item>
+    <name>Mango Delight</name>
+    <category>Signature Bowl</category>
+    <description>Tropical overnight oats topped with fresh sweet mango chunks, crushed graham, and toasted coconut flakes.</description>
+    <calories>320</calories>
+    <benefits>High in Vitamin C, antioxidants, and pure happiness.</benefits>
+    <price>130</price>
+    <image>images/25.jpg</image>
+  </item>
+  <item>
+    <name>Apple Cinnamon</name>
+    <category>Signature Bowl</category>
+    <description>Warmly spiced overnight oats layered with crisp diced apples, cinnamon, and crunchy pecans.</description>
+    <calories>310</calories>
+    <benefits>A great source of dietary fiber that promotes heart health.</benefits>
+    <price>130</price>
+    <image>images/20.jpg</image>
+  </item>
+
+</catalog>

@@ -1,0 +1,7 @@
+<!ELEMENT catalog (item+)>
+<!ELEMENT item (name, category, description, calories, benefits)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT category (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT calories (#PCDATA)>
+<!ELEMENT benefits (#PCDATA)>
